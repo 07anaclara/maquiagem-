@@ -1,0 +1,108 @@
+/* Reset e Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.8;
+}
+
+/* Fundo Vibrante e Moderno */
+.bg-batom {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Gradiente que remete ao batom vermelho/vinho */
+    background: linear-gradient(135deg, #d17a9d 0%, #d17a9d 100%);
+    padding: 20px;
+}
+
+/* Container de Texto Estilizado */
+.container-texto {
+    max-width: 600px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.98);
+    padding: 60px 40px;
+    border-radius: 60px 5px 60px 5px; /* Bordas que lembram o design de cosméticos */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border: 2px solid #d17a9d;
+}
+
+/* Título Impactante */
+.titulo-batom {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color:#d17a9d ;
+    margin-bottom: 30px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+/* Detalhe decorativo sob o título */
+.titulo-batom::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color:#d17a9d ;
+    margin: 10px auto;
+    border-radius: 2px;
+}
+
+/* Conteúdo do Texto */
+.conteudo-texto p {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 35px;
+    text-align: justify;
+    padding: 0 10px;
+}
+
+/* Botão de Navegação */
+.navegacao {
+    margin-top: 20px;
+}
+
+.btn-menu {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background-color:#d17a9d ;
+    padding: 14px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px #d17a9d(217, 4, 41, 0.4);
+}
+
+.btn-menu:hover {
+    background-color:#d17a9d ;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px#d17a9d (112, 13, 13, 0.5);
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 500px) {
+    .container-texto {
+        padding: 40px 20px;
+        border-radius: 30px 5px;
+    }
+
+    .titulo-batom {
+        font-size: 2.2rem;
+    }
+
+    .conteudo-texto p {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,152 @@
+/* Configurações de Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff9f9;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Layout Principal */
+.bg-produtos-3 {
+    min-height: 100vh;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #fff9f9 0%, #f3e7e7 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-produtos {
+    max-width: 1100px;
+    width: 100%;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(180, 150, 150, 0.1);
+}
+
+/* Título Principal */
+.header-produtos {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.header-produtos h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    color: #d17a9d; /* Rosa malva profundo */
+    letter-spacing: 3px;
+    line-height: 1.1;
+}
+
+/* Grid de Exibição */
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.coluna {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #f9ecec;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.coluna:hover {
+    transform: scale(1.03);
+    border-color:#d17a9d ;
+    box-shadow: 0 10px 20px rgba(155, 107, 107, 0.08);
+}
+
+/* Estilo do Título Rosa Suave */
+.rosa-suave {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #d17a9d; /* Rosa antigo/suave */
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.rosa-suave::after {
+    content: '';
+    display: block;
+    width: 40%;
+    height: 3px;
+    background:#f0d0db ;
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+/* Lista de Produtos */
+.coluna ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.coluna li {
+    font-size: 0.95rem;
+    padding: 8px 0;
+    color: #5a5a5a;
+    border-bottom: 1px solid #fff5f5;
+}
+
+.coluna li:last-child {
+    border-bottom: none;
+}
+
+/* Botões de Navegação */
+.navegacao {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-link {
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #d17a9d;
+    padding: 12px 28px;
+    border: 2px solid #d17a9d;
+    border-radius: 8px; /* Design um pouco mais retangular/moderno */
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-link:hover {
+    background-color:#d17a9d ;
+    color: #fff;
+    box-shadow: 0 4px 12px #d17a9d(181, 131, 141, 0.3);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .container-produtos {
+        padding: 25px 15px;
+    }
+
+    .header-produtos h1 {
+        font-size: 1.8rem;
+    }
+
+    .navegacao {
+        flex-direction: column;
+    }
+
+    .btn-link {
+        text-align: center;
+    }
+}

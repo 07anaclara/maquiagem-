@@ -1,0 +1,98 @@
+/* --- Reset e Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcfaf8; /* Creme bem suave */
+    color: #4a4a4a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- Container Principal --- */
+.bg-conteudo {
+    width: 100%;
+    max-width: 500px;
+}
+
+.menu-container {
+    background-color: #ffffff;
+    padding: 50px 40px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-left: 6px solid #b38896; /* Detalhe lateral elegante */
+}
+
+/* --- Título --- */
+.titulo-menu {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #2c2c2c;
+    line-height: 1.1;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* --- Lista de Links --- */
+.lista-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-link {
+    text-decoration: none;
+    color: #555;
+    font-size: 1rem;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+/* Pequeno detalhe de número ou ícone antes do texto */
+.item-link::before {
+    content: "•";
+    margin-right: 10px;
+    color: #b38896;
+    font-size: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: translateX(-10px);
+}
+
+/* --- Efeitos de Hover --- */
+.item-link:hover {
+    color: #b38896; 
+    padding-left: 10px;
+}
+
+.item-link:hover::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Remove a borda do último link para ficar mais limpo */
+.item-link:last-child {
+    border-bottom: none;
+}
+
+/* --- Responsividade --- */
+@media (max-width: 400px) {
+    .menu-container {
+        padding: 30px 20px;
+    }
+    
+    .titulo-menu {
+        font-size: 1.8rem;
+    }
+}

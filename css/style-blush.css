@@ -1,0 +1,100 @@
+/* Reset e Configurações Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color:#d17a9d;
+    line-height: 1.8;
+}
+
+/* Fundo com efeito "Glow" */
+.bg-blush {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top right, #fff5f5 0%, #ffe3e3 100%);
+    padding: 20px;
+}
+
+/* Container Centralizado */
+.container-texto {
+    max-width: 600px;
+    width: 100%;
+    background: #ffffff;
+    padding: 50px 40px;
+    border-radius: 30px;
+    text-align: center;
+    /* Sombra suave e rosada */
+    box-shadow: 0 20px 40px #d17a9d(255, 182, 193, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Detalhe decorativo que remete a uma "pincelada" */
+.container-texto::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 192, 203, 0.3);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+/* Título da Sessão */
+.titulo-sessao {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    color:#d17a9d ; /* Rosa Blush */
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Conteúdo Informativo */
+.conteudo-informativo p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Botão de Retornar */
+.btn-retornar {
+    display: inline-block;
+    text-decoration: none;
+    background-color:#d17a9d ;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-retornar:hover {
+    background-color: transparent;
+    color: #d17a9d;
+    border-color:#d17a9d ;
+    transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container-texto {
+        padding: 35px 20px;
+    }
+    
+    .titulo-sessao {
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,153 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdf6f6; /* Um tom de pele/rosa bem clarinho */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Fundo da Seção Principal */
+.bg-cadastro {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Container do Formulário */
+.form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid #f7a5e2; /* Tom bronze/dourado para sofisticação */
+}
+
+/* Título */
+.title-cadastro {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5e503f;
+    letter-spacing: 2px;
+}
+
+/* Grupos de Input */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #8d99ae;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #b38896; 
+    box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.1);
+}
+/* Botão de Ação (Atualizado para funcionar como Button de formulário) */
+.btn-action {
+    /* Estrutura */
+    display: block;      /* Mudamos para block para ocupar a largura do form */
+    width: 100%;         /* Faz o botão ocupar toda a largura disponível */
+    padding: 15px;
+    margin-top: 20px;
+    text-decoration: none;
+    
+    /* Reset de estilos de botão nativo */
+    border: none;
+    cursor: pointer;
+    outline: none;
+
+    /* Cores e Tipografia */
+    background-color: #eca3cc; 
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-align: center;
+    text-transform: uppercase; /* Deixa o texto em caixa alta para mais impacto */
+    
+    /* Bordas e Suavização */
+    border-radius: 50px; 
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(236, 163, 204, 0.3);
+}
+
+/* Efeito ao passar o mouse */
+.btn-action:hover {
+    background-color: #681b51; 
+    transform: translateY(-3px); 
+    box-shadow: 0 6px 20px rgba(104, 27, 81, 0.25);
+}
+
+/* Efeito ao clicar */
+.btn-action:active {
+    transform: translateY(-1px);
+}
+/* Estilo comum para os botões da tabela */
+.btn-edit, .btn-delete {
+    padding: 8px 15px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    margin: 2px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Botão Editar - Tom Bronze/Dourado conforme seu formulário */
+.btn-edit {
+    background-color: #ec8bc7; /* Tom bronze sutil */
+    color: white;
+    box-shadow: 0 4px 10px rgba(212, 163, 115, 0.2);
+}
+
+.btn-edit:hover {
+    background-color: #b38896;
+    transform: translateY(-2px);
+}
+
+/* Botão Excluir - Tom Rosa/Vinho para alerta */
+.btn-delete {
+    background-color: #eca3cc; /* Rosa do seu botão original */
+    color: white;
+    box-shadow: 0 4px 10px rgba(236, 163, 204, 0.2);
+}
+
+.btn-delete:hover {
+    background-color: #681b51; /* Vinho do seu efeito hover */
+    transform: translateY(-2px);
+}

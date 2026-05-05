@@ -1,0 +1,137 @@
+/* Reset e Definições de Fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #d17a9d;
+    line-height: 1.6;
+}
+
+/* Fundo com efeito de gradiente esfumado */
+.bg-esfumado {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ec7fbb 0%,#d17a9d  50%, #d6cbcb 100%);
+    padding: 40px 20px;
+}
+
+.container-esfumado {
+    max-width: 1100px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.98);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Título */
+.titulo-esfumado {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    text-align: center;
+    color: #333;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #d17a9d;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 10px;
+}
+
+/* Grid de Instruções */
+.grid-instrucoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Três colunas iguais */
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.col-texto {
+    background: #fdfbfb;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #d17a9d;
+    transition: all 0.3s ease;
+}
+
+.col-texto:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transform: translateY(-5px);
+}
+
+.col-texto p {
+    font-weight: 300;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+/* Estilo das Listas */
+.col-texto ul {
+    list-style: none;
+}
+
+.col-texto li {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.col-texto li:last-child {
+    border-bottom: none;
+}
+
+/* Marcador personalizado (pincel ou ponto) */
+.col-texto li::before {
+    content: '●';
+    position: absolute;
+    left: 0;
+    color: #d17a9d;
+    font-size: 0.8rem;
+}
+
+/* Botão Voltar */
+.btn-voltar {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 40px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.btn-voltar:hover {
+    background-color: #d17a9d;
+    letter-spacing: 1px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .grid-instrucoes {
+        grid-template-columns: 1fr; /* Transforma em uma coluna no celular */
+    }
+    
+    .container-esfumado {
+        padding: 30px 20px;
+    }
+
+    .titulo-esfumado {
+        font-size: 1.8rem;
+    }
+}

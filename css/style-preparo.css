@@ -1,0 +1,87 @@
+/* Reset de margens e box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #4a4a4a;
+    line-height: 1.8;
+}
+
+/* Fundo com um tom suave de "Skin Care" */
+.bg-preparo {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), 
+                url('https://images.unsplash.com/photo-1556229162-5c63ed9c4ffb?q=80&w=2000') no-repeat center center/cover;
+    padding: 20px;
+}
+
+/* Cartão de conteúdo */
+.container-texto {
+    max-width: 700px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 50px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    border-top: 5px solid #d17a9d; /* Detalhe em tom de base/pele */
+}
+
+/* Título estilizado */
+.titulo-preparo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #d17a9d;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+/* Estilização do texto informativo */
+.texto-informativo p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    text-align: justify; /* Melhora a leitura em blocos de texto */
+    color: #555;
+}
+
+/* Botão de Voltar */
+.btn-voltar {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 35px;
+    background-color: #d17a9d;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px#d17a9d (212, 163, 115, 0.3);
+}
+
+.btn-voltar:hover {
+    background-color: #d17a9d;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px #d17a9d(212, 163, 115, 0.4);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+    .container-texto {
+        padding: 30px 20px;
+    }
+
+    .titulo-preparo {
+        font-size: 1.8rem;
+    }
+
+    .texto-informativo p {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,94 @@
+/* Reset padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #d17a9d; /* Marrom acinzentado suave */
+    line-height: 1.7;
+}
+
+/* Fundo com tom de pele/base */
+.bg-base {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#e6a4be ; /* Cor de fundo "nude" */
+    background: radial-gradient(circle, #ecbbd6 0%, #d17a9d 100%);
+    padding: 20px;
+}
+
+/* Container de Instrução */
+.container-instrucao {
+    max-width: 650px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 60px 40px;
+    border-radius: 40px 5px 40px 5px; /* Bordas assimétricas modernas */
+    box-shadow: 20px 20px 60px #dda8bd, -20px -20px 60px #ffffff;
+    text-align: center;
+}
+
+/* Título da Sessão */
+.titulo-sessao {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #d17a9d; /* Tom de base mais escura */
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+/* Detalhe abaixo do título */
+.titulo-sessao::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #d17a9d;
+    margin: 15px auto 0;
+}
+
+/* Bloco de Texto */
+.bloco-texto p {
+    margin-bottom: 25px;
+    font-size: 1.05rem;
+    text-align: left; /* Alinhamento à esquerda para melhor leitura de instruções */
+    border-left: 3px solid #d17a9d; /* Detalhe lateral cor de corretivo */
+    padding-left: 20px;
+}
+
+/* Navegação Interna */
+.navegacao-interna {
+    margin-top: 40px;
+}
+
+.link-voltar {
+    text-decoration: none;
+    color: #d17a9d;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.link-voltar:hover {
+    color: #d17a9d;
+    letter-spacing: 1px;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container-instrucao {
+        padding: 40px 20px;
+    }
+    
+    .titulo-sessao {
+        font-size: 1.6rem;
+    }
+}
