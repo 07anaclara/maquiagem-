@@ -1,94 +1,157 @@
-/* Reset padrão */
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
+html,
 body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    color: #514249;
     font-family: 'Poppins', sans-serif;
-    color: #d17a9d; /* Marrom acinzentado suave */
-    line-height: 1.7;
+    line-height: 1.75;
 }
 
-/* Fundo com tom de pele/base */
 .bg-base {
-    min-height: 100vh;
     display: flex;
-    justify-content: center;
+    min-height: 100vh;
     align-items: center;
-    background-color:#e6a4be ; /* Cor de fundo "nude" */
-    background: radial-gradient(circle, #ecbbd6 0%, #d17a9d 100%);
-    padding: 20px;
+    justify-content: center;
+    padding: clamp(24px, 5vw, 64px) 20px;
+    background: #fff;
 }
 
-/* Container de Instrução */
 .container-instrucao {
-    max-width: 650px;
-    width: 100%;
-    background-color: #ffffff;
-    padding: 60px 40px;
-    border-radius: 40px 5px 40px 5px; /* Bordas assimétricas modernas */
-    box-shadow: 20px 20px 60px #dda8bd, -20px -20px 60px #ffffff;
-    text-align: center;
-}
-
-/* Título da Sessão */
-.titulo-sessao {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.2rem;
-    color: #d17a9d; /* Tom de base mais escura */
-    margin-bottom: 35px;
-    letter-spacing: 1px;
     position: relative;
+    width: min(860px, 100%);
+    overflow: hidden;
+    padding: clamp(30px, 6vw, 64px);
+    border: 1px solid rgba(151, 68, 101, 0.16);
+    border-radius: 6px 30px 6px 30px;
+    background: #fff9fb;
+    box-shadow: 0 24px 70px rgba(119, 49, 77, 0.16);
 }
 
-/* Detalhe abaixo do título */
-.titulo-sessao::after {
+.container-instrucao::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 7px;
+    height: 100%;
+    background: linear-gradient(180deg, #d95f8e, #f0a9c1);
     content: '';
+}
+
+.titulo-sessao {
+    margin: 0 0 34px;
+    color: #572d40;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.12;
+}
+
+.titulo-sessao::before {
     display: block;
-    width: 60px;
-    height: 3px;
-    background-color: #d17a9d;
-    margin: 15px auto 0;
+    margin-bottom: 12px;
+    color: #b44270;
+    content: 'PELE • GUIA DE APLICAÇÃO';
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
 }
 
-/* Bloco de Texto */
+.titulo-sessao::after {
+    display: block;
+    width: 72px;
+    height: 2px;
+    margin-top: 20px;
+    background: #d95f8e;
+    content: '';
+}
+
+.bloco-texto {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    counter-reset: etapa;
+}
+
 .bloco-texto p {
-    margin-bottom: 25px;
-    font-size: 1.05rem;
-    text-align: left; /* Alinhamento à esquerda para melhor leitura de instruções */
-    border-left: 3px solid #d17a9d; /* Detalhe lateral cor de corretivo */
-    padding-left: 20px;
+    position: relative;
+    min-height: 180px;
+    margin: 0;
+    padding: 52px 22px 22px;
+    border: 1px solid #f0cfdb;
+    border-radius: 4px 18px 4px 18px;
+    background: #fff1f6;
+    color: #634653;
+    font-size: 0.98rem;
 }
 
-/* Navegação Interna */
+.bloco-texto p::before {
+    position: absolute;
+    top: 16px;
+    left: 22px;
+    color: #b44270;
+    content: '0' counter(etapa);
+    counter-increment: etapa;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
 .navegacao-interna {
-    margin-top: 40px;
+    margin-top: 32px;
 }
 
 .link-voltar {
-    text-decoration: none;
-    color: #d17a9d;
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 23px;
+    border: 1px solid #ad426c;
+    border-radius: 3px 18px 3px 18px;
+    background: #ad426c;
+    color: #fff;
+    font-size: 0.88rem;
     font-weight: 600;
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    transition: all 0.3s ease;
-    display: inline-block;
+    text-decoration: none;
+    transition: background-color 180ms ease, transform 180ms ease;
 }
 
 .link-voltar:hover {
-    color: #d17a9d;
-    letter-spacing: 1px;
+    transform: translateY(-2px);
+    background: #87304f;
 }
 
-/* Responsividade */
-@media (max-width: 480px) {
+.link-voltar:focus-visible {
+    outline: 3px solid rgba(217, 95, 142, 0.4);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
     .container-instrucao {
-        padding: 40px 20px;
+        border-radius: 4px 22px 4px 22px;
     }
-    
-    .titulo-sessao {
-        font-size: 1.6rem;
+
+    .bloco-texto {
+        grid-template-columns: 1fr;
+    }
+
+    .bloco-texto p {
+        min-height: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 }

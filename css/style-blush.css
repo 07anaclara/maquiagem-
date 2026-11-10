@@ -1,100 +1,149 @@
-/* Reset e Configurações Base */
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
+html,
 body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    color: #514249;
     font-family: 'Poppins', sans-serif;
-    color:#d17a9d;
-    line-height: 1.8;
+    line-height: 1.75;
 }
 
-/* Fundo com efeito "Glow" */
 .bg-blush {
-    min-height: 100vh;
     display: flex;
-    justify-content: center;
+    min-height: 100vh;
     align-items: center;
-    background: radial-gradient(circle at top right, #fff5f5 0%, #ffe3e3 100%);
-    padding: 20px;
+    justify-content: center;
+    padding: clamp(24px, 5vw, 64px) 20px;
+    background: #fff;
 }
 
-/* Container Centralizado */
 .container-texto {
-    max-width: 600px;
-    width: 100%;
-    background: #ffffff;
-    padding: 50px 40px;
-    border-radius: 30px;
-    text-align: center;
-    /* Sombra suave e rosada */
-    box-shadow: 0 20px 40px #d17a9d(255, 182, 193, 0.2);
     position: relative;
+    width: min(820px, 100%);
     overflow: hidden;
+    padding: clamp(30px, 6vw, 64px);
+    border: 1px solid rgba(151, 68, 101, 0.16);
+    border-radius: 6px 30px 6px 30px;
+    background: #fff9fb;
+    box-shadow: 0 24px 70px rgba(119, 49, 77, 0.16);
 }
 
-/* Detalhe decorativo que remete a uma "pincelada" */
 .container-texto::before {
-    content: '';
     position: absolute;
-    top: -50px;
-    right: -50px;
-    width: 150px;
-    height: 150px;
-    background: rgba(255, 192, 203, 0.3);
+    top: 0;
+    left: 0;
+    width: 7px;
+    height: 100%;
+    background: linear-gradient(180deg, #d95f8e, #f0a9c1);
+    content: '';
+}
+
+.container-texto::after {
+    position: absolute;
+    top: -110px;
+    right: -80px;
+    width: 240px;
+    height: 240px;
+    border: 1px solid rgba(217, 95, 142, 0.24);
     border-radius: 50%;
-    filter: blur(40px);
+    box-shadow: 0 0 0 22px rgba(217, 95, 142, 0.06), 0 0 0 44px rgba(217, 95, 142, 0.04);
+    content: '';
+    pointer-events: none;
 }
 
-/* Título da Sessão */
 .titulo-sessao {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.4rem;
-    color:#d17a9d ; /* Rosa Blush */
-    margin-bottom: 30px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
-
-/* Conteúdo Informativo */
-.conteudo-informativo p {
-    font-size: 1.1rem;
-    color: #666;
-    margin-bottom: 30px;
     position: relative;
-    z-index: 1;
+    margin: 0 0 26px;
+    color: #572d40;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.12;
 }
 
-/* Botão de Retornar */
-.btn-retornar {
-    display: inline-block;
-    text-decoration: none;
-    background-color:#d17a9d ;
-    color: #fff;
-    padding: 12px 30px;
-    border-radius: 50px;
+.titulo-sessao::before {
+    display: block;
+    margin-bottom: 12px;
+    color: #b44270;
+    content: 'COR E ACABAMENTO';
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.72rem;
     font-weight: 600;
-    font-size: 0.9rem;
-    transition: all 0.3s ease;
-    border: 2px solid transparent;
+    letter-spacing: 0.16em;
+}
+
+.titulo-sessao::after {
+    display: block;
+    width: 72px;
+    height: 2px;
+    margin-top: 20px;
+    background: #d95f8e;
+    content: '';
+}
+
+.conteudo-informativo p {
+    position: relative;
+    max-width: 650px;
+    margin: 0;
+    padding: 22px 24px;
+    border-left: 3px solid #d95f8e;
+    background: #fff1f6;
+    color: #634653;
+    font-size: clamp(1rem, 2vw, 1.12rem);
+    line-height: 1.9;
+}
+
+.links-navegacao {
+    position: relative;
+    margin-top: 32px;
+}
+
+.btn-retornar {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 23px;
+    border: 1px solid #ad426c;
+    border-radius: 3px 18px 3px 18px;
+    background: #ad426c;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 180ms ease, transform 180ms ease;
 }
 
 .btn-retornar:hover {
-    background-color: transparent;
-    color: #d17a9d;
-    border-color:#d17a9d ;
-    transform: scale(1.05);
+    transform: translateY(-2px);
+    background: #87304f;
 }
 
-/* Responsividade */
-@media (max-width: 480px) {
+.btn-retornar:focus-visible {
+    outline: 3px solid rgba(217, 95, 142, 0.4);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
     .container-texto {
-        padding: 35px 20px;
+        border-radius: 4px 22px 4px 22px;
     }
-    
-    .titulo-sessao {
-        font-size: 1.8rem;
+
+    .conteudo-informativo p {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 }
